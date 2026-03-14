@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Component</title>
+    <style>
+        :root {
+            --primary-color: #2ecc71;
+            --btn-color: blue;
+            --card-bg: white;
+            --shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Reusable Pricing Card Component */
+        .pricing-card {
+            width: 320px;
+            background-color: var(--card-bg);
+            box-shadow: var(--shadow);
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .pricing-card .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: black;
+        }
+
+        .pricing-card .price {
+            font-size: 28px;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid white;
+            color: gray;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .btn {
+            background-color: var(--btn-color);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pricing-card">
+        <h2 class="title">Basic Plan</h2>
+        <p class="price">$9.99 /month</p>
+        
+        <ul class="features">
+            <li>1 GB Storage</li>
+            <li>Basic Support</li>
+            <li>All Core Features</li>
+        </ul>
+
+        <button class="btn">Start Trial</button>
+    </div>
+
+</body>
+</html>
